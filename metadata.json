@@ -1,0 +1,7 @@
+{
+  "name": "Image2Code - AI-Powered UI to Code Converter",
+  "description": "A high-performance tool that instantly transforms UI screenshots into clean, responsive HTML, CSS, and JavaScript code using the advanced Gemini API.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
